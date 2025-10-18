@@ -1,0 +1,224 @@
+{
+    "compilerQuestions": [
+        {
+            "id": 1,
+            "title": "Add Two Numbers",
+            "question": "Read two integers and print their sum.",
+            "description": "In this problem, you are tasked with reading two integers from the input and computing their sum. The input consists of two lines, each containing a single integer. The output should be a single integer representing the sum of the two numbers. For example, if the input is '12' on the first line and '14' on the second line, the program should output '26'. This problem simulates a basic calculator scenario where you need to add two numbers provided by a user, such as calculating the total cost of two items.",
+            "sample_input": "12\n14",
+            "sample_output": "26",
+            "sample_code": {
+                "python": {
+                    "hint1": "## Use input() to read user inputs as strings",
+                    "hint2": "## Convert inputs to integers using int() for arithmetic",
+                    "hint3": "## sample code\na = int(input())\nb = int(input())\nprint(a + b)"
+                },
+                "java": {
+                    "hint1": "// Use Scanner to read input from System.in",
+                    "hint2": "// Use nextInt() to read integers and println() to output",
+                    "hint3": "// sample code\nimport java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int a = scanner.nextInt();\n        int b = scanner.nextInt();\n        System.out.println(a + b);\n        scanner.close();\n    }\n}"
+                },
+                "php": {
+                    "hint1": "// Use fgets(STDIN) to read input from standard input",
+                    "hint2": "// Cast input to integer using (int) and trim whitespace with trim()",
+                    "hint3": "<?php\n$a = (int)trim(fgets(STDIN));\n$b = (int)trim(fgets(STDIN));\necho $a + $b;\n?>"
+                },
+                "NodeJs": {
+                    "hint1": "// Use readline module with rl.question to prompt for input",
+                    "hint2": "// Use parseInt() to convert input strings to integers",
+                    "hint3": "const readline = require('readline');\n\nconst rl = readline.createInterface({\n    input: process.stdin,\n    output: process.stdout\n});\n\nrl.question('', (first) => {\n    rl.question('', (second) => {\n        const sum = parseInt(first) + parseInt(second);\n        console.log(sum);\n        rl.close();\n    });\n});"
+                }
+            },
+            "test_cases": [
+                {
+                    "inputs": "5\n7\n",
+                    "outputs": "12"
+                },
+                {
+                    "inputs": "10\n20\n",
+                    "outputs": "30"
+                },
+                {
+                    "inputs": "-1\n3\n",
+                    "outputs": "2"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Factorial",
+            "question": "Read a non-negative integer and print its factorial.",
+            "description": "This problem requires you to compute the factorial of a given non-negative integer. The input is a single integer n (0 ≤ n ≤ 12) on one line, and you need to calculate n! (n factorial), which is the product of all positive integers up to n (e.g., 5! = 5 × 4 × 3 × 2 × 1 = 120). For n = 0, the factorial is 1. The output should be a single integer representing the factorial. This scenario is common in mathematical computations, such as calculating permutations or combinations in probability problems.",
+            "sample_input": "5",
+            "sample_output": "120",
+            "sample_code": {
+                "python": {
+                    "hint1": "## Use a loop to multiply numbers from 1 to n",
+                    "hint2": "## Handle the case where n = 0 (factorial is 1)",
+                    "hint3": "## sample code\nn = int(input())\nresult = 1\nfor i in range(1, n + 1):\n    result *= i\nprint(result)"
+                },
+                "java": {
+                    "hint1": "// Use a for loop to iterate from 1 to n",
+                    "hint2": "// Initialize a long variable to store the factorial",
+                    "hint3": "// sample code\nimport java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int n = scanner.nextInt();\n        long result = 1;\n        for (int i = 1; i <= n; i++) {\n            result *= i;\n        }\n        System.out.println(result);\n        scanner.close();\n    }\n}"
+                },
+                "php": {
+                    "hint1": "// Use a for loop to multiply numbers from 1 to n",
+                    "hint2": "// Initialize a variable to 1 to handle n=0 case",
+                    "hint3": "<?php\n$n = (int)trim(fgets(STDIN));\n$result = 1;\nfor ($i = 1; $i <= $n; $i++) {\n    $result *= $i;\n}\necho $result;\n?>"
+                },
+                "NodeJs": {
+                    "hint1": "// Use readline module with rl.question to prompt for input",
+                    "hint2": "// Use a for loop to compute factorial, starting with 1 for n=0",
+                    "hint3": "const readline = require('readline');\n\nconst rl = readline.createInterface({\n    input: process.stdin,\n    output: process.stdout\n});\n\nrl.question('', (input) => {\n    const n = parseInt(input);\n    let result = 1;\n    for (let i = 1; i <= n; i++) {\n        result *= i;\n    }\n    console.log(result);\n    rl.close();\n});"
+                }
+            },
+            "test_cases": [
+                {
+                    "inputs": "3\n",
+                    "outputs": "6"
+                },
+                {
+                    "inputs": "4\n",
+                    "outputs": "24"
+                },
+                {
+                    "inputs": "0\n",
+                    "outputs": "1"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Check Even or Odd",
+            "question": "Read an integer and print 'Even' if it is even, 'Odd' otherwise.",
+            "description": "Your task is to determine whether a given integer is even or odd. The input is a single integer on one line, which can be positive, negative, or zero. You should output the string 'Even' if the number is divisible by 2, or 'Odd' if it is not. For example, if the input is '4', the output is 'Even'; if the input is '7', the output is 'Odd'. This problem is useful in scenarios like categorizing numbers, such as determining if a day count is even or odd in a scheduling system.",
+            "sample_input": "4",
+            "sample_output": "Even",
+            "sample_code": {
+                "python": {
+                    "hint1": "## Use the modulo operator (%) to check divisibility by 2",
+                    "hint2": "## Use if-else to print 'Even' or 'Odd'",
+                    "hint3": "## sample code\nn = int(input())\nif n % 2 == 0:\n    print('Even')\nelse:\n    print('Odd')"
+                },
+                "java": {
+                    "hint1": "// Use the modulo operator (%) to test if number is divisible by 2",
+                    "hint2": "// Use if-else statements to output 'Even' or 'Odd'",
+                    "hint3": "// sample code\nimport java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int n = scanner.nextInt();\n        if (n % 2 == 0) {\n            System.out.println(\"Even\");\n        } else {\n            System.out.println(\"Odd\");\n        }\n        scanner.close();\n    }\n}"
+                },
+                "php": {
+                    "hint1": "// Use the modulo operator (%) to check divisibility by 2",
+                    "hint2": "// Use if-else to output 'Even' or 'Odd'",
+                    "hint3": "<?php\n$n = (int)trim(fgets(STDIN));\nif ($n % 2 == 0) {\n    echo \"Even\\n\";\n} else {\n    echo \"Odd\";\n}\n?>"
+                },
+                "NodeJs": {
+                    "hint1": "// Use readline module with rl.question to prompt for input",
+                    "hint2": "// Use modulo operator (%) to check if number is even",
+                    "hint3": "const readline = require('readline');\n\nconst rl = readline.createInterface({\n    input: process.stdin,\n    output: process.stdout\n});\n\nrl.question('', (input) => {\n    const n = parseInt(input);\n    console.log(n % 2 === 0 ? 'Even' : 'Odd');\n    rl.close();\n});"
+                }
+            },
+            "test_cases": [
+                {
+                    "inputs": "6\n",
+                    "outputs": "Even"
+                },
+                {
+                    "inputs": "7\n",
+                    "outputs": "Odd"
+                },
+                {
+                    "inputs": "0\n",
+                    "outputs": "Even"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Reverse a String",
+            "question": "Read a string and print its reverse.",
+            "description": "In this problem, you need to read a single line of text (a string) and print it in reverse order. The input is a string containing printable ASCII characters, which may be empty. The output should be the string with its characters reversed. For example, if the input is 'hello', the output is 'olleh'; if the input is empty, the output is empty. This scenario is common in text processing tasks, such as reversing a user’s name or decoding a reversed message.",
+            "sample_input": "hello",
+            "sample_output": "olleh",
+            "sample_code": {
+                "python": {
+                    "hint1": "## Use string slicing with [::-1] to reverse a string",
+                    "hint2": "## Read input using input() without additional parsing",
+                    "hint3": "## sample code\ns = input()\nprint(s[::-1])"
+                },
+                "java": {
+                    "hint1": "// Use StringBuilder to efficiently build the reversed string",
+                    "hint2": "// Iterate over the string from end to start",
+                    "hint3": "// sample code\nimport java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        String s = scanner.nextLine();\n        StringBuilder reversed = new StringBuilder();\n        for (int i = s.length() - 1; i >= 0; i--) {\n            reversed.append(s.charAt(i));\n        }\n        System.out.println(reversed.toString());\n        scanner.close();\n    }\n}"
+                },
+                "php": {
+                    "hint1": "// Use strrev() or a loop to reverse the string",
+                    "hint2": "// Read input using fgets(STDIN) and trim whitespace",
+                    "hint3": "<?php\n$s = trim(fgets(STDIN));\necho strrev($s);\n?>"
+                },
+                "NodeJs": {
+                    "hint1": "// Use readline module with rl.question to prompt for input",
+                    "hint2": "// Use split('').reverse().join('') to reverse the string",
+                    "hint3": "const readline = require('readline');\n\nconst rl = readline.createInterface({\n    input: process.stdin,\n    output: process.stdout\n});\n\nrl.question('', (input) => {\n    console.log(input.split('').reverse().join(''));\n    rl.close();\n});"
+                }
+            },
+            "test_cases": [
+                {
+                    "inputs": "world\n",
+                    "outputs": "dlrow"
+                },
+                {
+                    "inputs": "python\n",
+                    "outputs": "nohtyp"
+                },
+                {
+                    "inputs": "\n",
+                    "outputs": ""
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Sum of Array",
+            "question": "Read the size of an array and its elements, then print their sum.",
+            "description": "Your task is to read an array of integers and compute their sum. The input consists of two lines: the first line contains an integer n (1 ≤ n ≤ 100), representing the array size, and the second line contains n space-separated integers. The output should be a single integer representing the sum of the array elements. For example, if the input is '4' followed by '1 2 3 4', the output is '10'. This problem simulates scenarios like calculating the total score of a team or summing expenses in a budget.",
+            "sample_input": "4\n1 2 3 4",
+            "sample_output": "10",
+            "sample_code": {
+                "python": {
+                    "hint1": "## Use input().split() to read space-separated values",
+                    "hint2": "## Convert strings to integers using map(int, ...)",
+                    "hint3": "## sample code\nn = int(input())\narr = list(map(int, input().split()))\nprint(sum(arr))"
+                },
+                "java": {
+                    "hint1": "// Read array size and create an array of that size",
+                    "hint2": "// Use a loop to read and sum array elements",
+                    "hint3": "// sample code\nimport java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        int n = scanner.nextInt();\n        int[] arr = new int[n];\n        int sum = 0;\n        for (int i = 0; i < n; i++) {\n            arr[i] = scanner.nextInt();\n            sum += arr[i];\n        }\n        System.out.println(sum);\n        scanner.close();\n    }\n}"
+                },
+                "php": {
+                    "hint1": "// Use fgets(STDIN) and explode() to read space-separated values",
+                    "hint2": "// Use array_sum() to compute the sum of array elements",
+                    "hint3": "<?php\n$n = (int)trim(fgets(STDIN));\n$arr = array_map('intval', explode(' ', trim(fgets(STDIN))));\necho array_sum($arr);\n?>"
+                },
+                "NodeJs": {
+                    "hint1": "// Use readline module to read input from process.stdin",
+                    "hint2": "// Use split(' ') and map(Number) to parse space-separated integers",
+                    "hint3": "const readline = require('readline');\n\nconst rl = readline.createInterface({\n    input: process.stdin,\n    output: process.stdout\n});\n\nlet inputs = [];\nrl.on('line', (line) => {\n    inputs.push(line);\n    if (inputs.length === 2) {\n        const arr = inputs[1].split(' ').map(Number);\n        console.log(arr.reduce((acc, val) => acc + val, 0));\n        rl.close();\n    }\n});"
+                }
+            },
+            "test_cases": [
+                {
+                    "inputs": "3\n1 2 3\n",
+                    "outputs": "6"
+                },
+                {
+                    "inputs": "5\n10 20 30 40 50\n",
+                    "outputs": "150"
+                },
+                {
+                    "inputs": "1\n5\n",
+                    "outputs": "5"
+                }
+            ]
+        }
+    ]
+}
